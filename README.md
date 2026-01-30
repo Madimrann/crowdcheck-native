@@ -6,6 +6,16 @@ CrowdCheck Native is a React Native application built with Expo for tracking cro
 > **Status: Personal Project**
 > This is a personal project created for experimentation and learning.
 
+## Screenshots
+
+| Home | Explore | Saved |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/home-map.png" width="200" /> | <img src="assets/screenshots/explore.png" width="200" /> | <img src="assets/screenshots/saved.png" width="200" /> |
+
+| Place Detail | Profile |
+|:---:|:---:|
+| <img src="assets/screenshots/place-detail.png" width="200" /> | <img src="assets/screenshots/profile.png" width="200" /> |
+
 ## Getting Started
 
 ### Prerequisites
