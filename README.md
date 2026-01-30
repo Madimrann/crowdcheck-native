@@ -3,8 +3,8 @@
 CrowdCheck Native is a React Native application built with Expo for tracking crowd levels at popular locations.
 
 > [!NOTE]
-> **Status: Work in Progress**
-> This project is currently under active development. Features and UI may change frequently.
+> **Status: Personal Project**
+> This is a personal project created for experimentation and learning.
 
 ## Getting Started
 
