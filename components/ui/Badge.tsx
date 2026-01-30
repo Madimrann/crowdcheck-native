@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
-type StatusLevel = 'busy' | 'medium' | 'chill';
+type StatusLevel = 'busy' | 'medium' | 'chill' | 'unknown';
 
 interface BadgeProps {
     status: StatusLevel;
@@ -13,6 +13,7 @@ export function Badge({ status }: BadgeProps) {
             case 'busy': return 'Very Busy';
             case 'medium': return 'Busy';
             case 'chill': return 'Chill';
+            case 'unknown': return 'Unknown';
         }
     };
 
@@ -21,6 +22,7 @@ export function Badge({ status }: BadgeProps) {
             case 'busy': return styles.busy;
             case 'medium': return styles.medium;
             case 'chill': return styles.chill;
+            case 'unknown': return styles.unknown;
         }
     };
 
@@ -68,5 +70,10 @@ const styles = StyleSheet.create({
         backgroundColor: 'rgba(34, 197, 94, 0.15)',
         borderColor: 'rgba(34, 197, 94, 0.3)',
         color: '#22c55e',
+    },
+    unknown: {
+        backgroundColor: 'rgba(148, 163, 184, 0.15)',
+        borderColor: 'rgba(148, 163, 184, 0.3)',
+        color: '#94a3b8',
     },
 });

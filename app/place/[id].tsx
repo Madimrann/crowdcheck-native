@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { View, Text, StyleSheet, ScrollView, SafeAreaView, TouchableOpacity } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, SafeAreaView, TouchableOpacity, DimensionValue } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { crowdEngine } from '../../lib/crowdEngine';
 import { Place } from '../../lib/types';
@@ -86,7 +86,7 @@ export default function PlaceDetail() {
     );
 }
 
-function ForecastRow({ time, level, color, width }: { time: string, level: string, color: string, width: string }) {
+function ForecastRow({ time, level, color, width }: { time: string, level: string, color: string, width: DimensionValue }) {
     return (
         <View style={styles.forecastRow}>
             <Text style={styles.timeLabel}>{time}</Text>
